@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>¿En qué gasta la Industria de Licores del Valle? · Contratación 2025–2026</title>
+  <meta name="description" content="Tablero ciudadano con los contratos y órdenes de la Industria de Licores del Valle (ILV) en 2025 y 2026, a partir de SECOP II, datos.gov.co y la web de la ILV.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0e3d7e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e3d7e'/%3E%3Cpath d='M13 5h6v6l3 5v10a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2V16l3-5z' fill='%23ffffff'/%3E%3Crect x='10' y='18' width='12' height='6' fill='%23f2a600'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="data/datos.js" defer></script>
+  <script src="assets/app.js" defer></script>
+  <script src="assets/exportar.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="hero-kicker">Datos abiertos · SECOP II</p>
+      <h1>¿En qué gasta la plata la Industria de Licores del Valle?</h1>
+      <p class="hero-sub">Contratos, órdenes de compra y órdenes de servicio de la ILV de las vigencias 2025 y 2026.</p>
+      <p class="hero-meta" id="corte">Cargando datos…</p>
+    </div>
+  </header>
+
+  <main class="wrap" id="app">
+    <section class="card filtros" id="filtros" aria-label="Filtros">
+      <div class="filtros-head">
+        <h2>Filtros</h2>
+        <button type="button" class="btn-link" id="limpiar">Restablecer</button>
+      </div>
+      <div class="anios" role="group" aria-labelledby="anio-lbl">
+        <span class="anios-label" id="anio-lbl">Vigencia</span>
+        <div class="seg" id="f-anio"></div>
+      </div>
+      <div class="filtros-grid">
+        <label class="campo campo-ancho"><span>Buscar por número, objeto o contratista</span><input type="search" id="f-q" placeholder="Ej.: patrocinio feria, 20260043, alcohol…" autocomplete="off"></label>
+        <label class="campo"><span>En qué se gasta</span><select id="f-cat"></select></label>
+        <label class="campo"><span>Contratista</span><select id="f-con"></select></label>
+      </div>
+      <details class="mas-filtros" id="mas-filtros">
+        <summary>Más filtros</summary>
+        <div class="filtros-grid">
+          <label class="campo"><span>Tipo</span><select id="f-tipo"></select></label>
+          <label class="campo"><span>Estado</span><select id="f-estado"></select></label>
+          <label class="campo"><span>Adiciones y modificaciones</span><select id="f-mod"></select></label>
+          <label class="campo"><span>Valor</span><select id="f-valor"></select></label>
+          <label class="campo"><span>Firmado desde</span><input type="date" id="f-desde" min="2025-01-01" max="2027-12-31"></label>
+          <label class="campo"><span>Firmado hasta</span><input type="date" id="f-hasta" min="2025-01-01" max="2027-12-31"></label>
+        </div>
+      </details>
+      <div class="chips" id="chips"></div>
+    </section>
+
+    <p class="resumen" id="resumen" aria-live="polite"></p>
+
+    <section class="kpis" aria-label="Indicadores">
+      <div class="card kpi"><span class="kpi-label">Valor contratado</span><strong class="kpi-val" id="k-valor">—</strong><span class="kpi-sub" id="k-valor-sub"></span></div>
+      <div class="card kpi"><span class="kpi-label">Contratos y órdenes</span><strong class="kpi-val" id="k-n">—</strong><span class="kpi-sub" id="k-n-sub"></span></div>
+      <button type="button" class="card kpi kpi-click kpi-boton" id="k-mayor-card"><span class="kpi-label">El más grande</span><strong class="kpi-val" id="k-mayor">—</strong><span class="kpi-sub" id="k-mayor-sub"></span></button>
+      <button type="button" class="card kpi kpi-click kpi-boton" id="k-mer-card"><span class="kpi-label">Mercadeo y patrocinios</span><strong class="kpi-val" id="k-mer">—</strong><span class="kpi-sub" id="k-mer-sub"></span></button>
+      <button type="button" class="card kpi kpi-click kpi-boton" id="k-adi-card"><span class="kpi-label">Adiciones en dinero</span><strong class="kpi-val" id="k-adi">—</strong><span class="kpi-sub" id="k-adi-sub"></span></button>
+      <button type="button" class="card kpi kpi-click kpi-boton" id="k-sin-card"><span class="kpi-label">Sin contratista visible</span><strong class="kpi-val" id="k-sin">—</strong><span class="kpi-sub" id="k-sin-sub"></span></button>
+    </section>
+
+    <section class="graficos">
+      <article class="card graf" id="g-grupos">
+        <h2>¿En qué se va la plata?</h2>
+        <p class="sub">Parte del valor total. Toque un grupo para filtrar.</p>
+        <div class="chart chart-share"></div>
+        <ul class="share-list" id="share-list"></ul>
+      </article>
+
+      <article class="card graf" id="g-tiempo">
+        <h2 id="g-tiempo-titulo">Valor en el tiempo</h2>
+        <ul class="leyenda" id="leyenda" aria-label="Grupos de gasto"></ul>
+        <div class="chart chart-tiempo"></div>
+        <p class="nota" id="tiempo-nota"></p>
+      </article>
+
+      <article class="card graf" id="g-categorias">
+        <h2>Gasto por categoría</h2>
+        <p class="sub">Según el objeto de cada contrato. Toque una barra para filtrar.</p>
+        <ul class="barras" id="b-cat"></ul>
+      </article>
+
+      <article class="card graf" id="g-contratistas">
+        <h2>¿Quién recibe los contratos?</h2>
+        <p class="sub" id="con-sub">Toque un contratista para filtrar.</p>
+        <ul class="barras" id="b-con"></ul>
+        <button type="button" class="btn btn-sec mas" id="con-mas" hidden></button>
+      </article>
+
+      <article class="card graf graf-ancho" id="g-anual">
+        <h2>2025 frente a 2026</h2>
+        <p class="sub">Valor por grupo de gasto en cada vigencia, con los demás filtros aplicados.</p>
+        <div class="comp" id="comp"></div>
+      </article>
+    </section>
+
+    <section class="card" id="contratos">
+      <div class="tabla-head">
+        <div>
+          <h2>Contratos y órdenes</h2>
+          <p class="sub" id="t-count">—</p>
+        </div>
+        <div class="tabla-acciones">
+          <label class="orden-movil">
+            <span class="sr">Ordenar por</span>
+            <select id="t-orden">
+              <option value="valor:-1">Mayor valor</option>
+              <option value="valor:1">Menor valor</option>
+              <option value="inicio:-1">Inicio más reciente</option>
+              <option value="inicio:1">Inicio más antiguo</option>
+              <option value="con:1">Contratista (A–Z)</option>
+              <option value="num:1">Número</option>
+            </select>
+          </label>
+          <button type="button" class="btn" id="exp-excel">Descargar Excel</button>
+          <button type="button" class="btn" id="exp-pdf">Descargar PDF</button>
+        </div>
+      </div>
+      <p class="estado-exp" id="exp-estado" role="status"></p>
+      <ul class="tarjetas" id="t-tarjetas"></ul>
+      <p class="vacio" id="t-vacio" hidden>No hay contratos con estos filtros.</p>
+      <div class="tabla-wrap" tabindex="0" role="region" aria-label="Tabla de contratos">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th data-sort="num" tabindex="0">N.º contrato</th>
+              <th data-sort="con" tabindex="0">Contratista</th>
+              <th>Objeto</th>
+              <th data-sort="valor" class="num" tabindex="0" aria-sort="descending">Valor</th>
+              <th data-sort="inicio" tabindex="0">Inicio</th>
+              <th data-sort="fin" tabindex="0">Fin</th>
+              <th data-sort="adicion" tabindex="0">Adiciones en dinero</th>
+              <th data-sort="dias" tabindex="0">Modif. de tiempo</th>
+              <th data-sort="estado" tabindex="0">Estado</th>
+              <th>Contrato</th>
+            </tr>
+          </thead>
+          <tbody id="t-body"></tbody>
+        </table>
+      </div>
+      <button type="button" class="btn btn-sec mas" id="t-mas" hidden>Mostrar más</button>
+    </section>
+
+    <section class="card aviso" id="vacios">
+      <h2>Lo que la ILV no deja ver en datos abiertos</h2>
+      <p id="v-1"></p>
+      <p id="v-2"></p>
+      <p id="v-3"></p>
+      <button type="button" class="btn-link" id="v-mods">Ver los contratos con modificación</button>
+    </section>
+
+    <details class="card notas" id="metodologia">
+      <summary>Cómo se armaron estas cifras</summary>
+      <ul>
+        <li><b>Fuentes:</b> <a href="https://www.datos.gov.co/d/p6dx-8zbt" rel="noopener">SECOP II – Procesos</a> (la lista completa), <a href="https://www.datos.gov.co/d/jbjy-vk9h" rel="noopener">Contratos Electrónicos</a>, <a href="https://www.datos.gov.co/d/f3ev-294c" rel="noopener">Fechas Cronograma</a> (firma, inicio y fin) y Archivos Descarga <a href="https://www.datos.gov.co/d/h4m3-b4e2" rel="noopener">2025</a> y <a href="https://www.datos.gov.co/d/dmgg-8hin" rel="noopener">2026</a> (documentos adjuntos), más las relaciones de contratos de la web de la ILV: <a href="https://ilvalle.com.co/wp-content/uploads/2026/07/CONTRATOS-2025.pdf" rel="noopener">2025</a> y <a href="https://ilvalle.com.co/wp-content/uploads/2026/08/CONTRATOS-ENERO-A-JUNIO-DE-2026.pdf" rel="noopener">enero a junio de 2026</a>. En SECOP I no hay contratos de la ILV firmados en 2025 ni en 2026.</li>
+        <li><b>Por qué no basta con «Contratos Electrónicos»:</b> la ILV contrata con régimen especial y casi todo lo publica como proceso con documentos adjuntos. Ese dataset solo trae 13 contratos de estas dos vigencias.</li>
+        <li><b>Valor:</b> el del contrato electrónico cuando existe; en los demás, el valor que la ILV registró al publicar el proceso. Es valor contratado, no pagado.</li>
+        <li><b>Contratista:</b> se toma de SECOP; si no aparece, de la web de la ILV; y si tampoco, del nombre de los documentos adjuntos. El detalle de cada contrato dice de dónde salió. Los nombres se unificaron para sumar bien.</li>
+        <li><b>Vigencia:</b> la del número del contrato u orden. Los de 2024 publicados en 2025 quedan fuera.</li>
+        <li><b>Categorías:</b> se asignan con reglas de palabras sobre el objeto; son una ayuda para analizar, no una clasificación oficial.</li>
+        <li><b>No suman en los totales:</b> el crédito de tesorería con Banco de Occidente (es un préstamo) y los contratos de distribución (no tienen cuantía). Sí aparecen en la tabla.</li>
+        <li><b>Estado:</b> «Liquidado» y «Terminado» salen de las actas adjuntas; «En ejecución» y «Plazo vencido» se calculan con las fechas publicadas y el día de hoy.</li>
+      </ul>
+      <details class="dep-detalle">
+        <summary id="dep-titulo">Ver los registros excluidos</summary>
+        <ul class="dep-lista" id="dep-lista"></ul>
+      </details>
+    </details>
+  </main>
+
+  <footer class="pie">
+    <div class="wrap">
+      <p>Sitio informativo no oficial, hecho con datos públicos. No pertenece a la ILV. Las cifras dependen de lo que la entidad reporta.</p>
+      <p><a href="https://github.com/jlzmontenegro/contratacion-ilv" rel="noopener">Código y datos en GitHub</a> · <a href="data/contratos.json">contratos.json</a></p>
+    </div>
+  </footer>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+
+  <dialog class="detalle" id="detalle" aria-labelledby="d-titulo">
+    <div class="detalle-head">
+      <h2 id="d-titulo">Contrato</h2>
+      <button type="button" class="cerrar" id="d-cerrar" aria-label="Cerrar">×</button>
+    </div>
+    <div id="d-cuerpo"></div>
+  </dialog>
+</body>
+</html>

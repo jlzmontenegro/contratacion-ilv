@@ -1,0 +1,4 @@
+{
+  "_nota": "Datos leídos a mano en los PDF de SECOP. Clave = número del contrato u orden como sale en el tablero. Campos opcionales: contratista, inicio, fin (AAAA-MM-DD), adicion (pesos), dias (prórroga en días). Luego: node scripts/build.mjs",
+  "_ejemplo": { "20260043": { "adicion": 0, "dias": 0 } }
+}

@@ -1,0 +1,1422 @@
+{
+ "fuentes": {
+  "2025": "https://ilvalle.com.co/wp-content/uploads/2026/07/CONTRATOS-2025.pdf",
+  "2026": "https://ilvalle.com.co/wp-content/uploads/2026/08/CONTRATOS-ENERO-A-JUNIO-DE-2026.pdf"
+ },
+ "contratos": [
+  {
+   "vigencia": 2025,
+   "numero": "20250001",
+   "contratista": "Allianz",
+   "objeto": "Prestación del servicio de salud “Plan Complementario Familiar” (Urgencia Hospitalización y Cirugía) para los familiares de los jubilados de la Industria de Licores del Valle, con preexistencias",
+   "aviso": "CO1.NTC.7294445"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250002",
+   "contratista": "SOS Activos",
+   "objeto": "Prestación del servicio de salud “Plan Complementario Familiar” (Urgencia Hospitalización y Cirugía) para el grupo basico de los familiares de los jubilados de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.7294444"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250003",
+   "contratista": "SOS Jubilados",
+   "objeto": "Prestación del servicio de salud “Plan Complementario Familiar” (Urgencia Hospitalización y Cirugía) para el grupo basico de los trabajadores activos de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.7294443"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250004",
+   "contratista": "Seguridad Nápoles",
+   "objeto": "Prestación de servicios de vigilancia privada en la modalidad fija, para las instalaciones en donde funciona la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.7285915"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250005",
+   "contratista": "Cars Special Service SAS",
+   "objeto": "Contratar el transporte para el personal que labora en la Industria de Licores del Valle en los horarios y eventos que determine la Gerencia General de la ILV",
+   "aviso": "CO1.NTC.7285916"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250006",
+   "contratista": "Fundacion Atenea",
+   "objeto": "Suministro diario de alimentos (almuerzos,",
+   "aviso": "CO1.NTC.7285917"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250007",
+   "contratista": "Rapiaseso",
+   "objeto": "Prestación del servicio de aseo, atención de cafetería y servicios varios para la Industria de Licores del Valle ubicada en el Km 02 VIA Rozo corregimiento de Palmaseca (Palmira).",
+   "aviso": "CO1.NTC.7285918"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250008",
+   "contratista": "Econo Tacna Distribuciones",
+   "objeto": "Compra, importación, distribución, comercialización y venta de los productos de La Industria de Licores del Valle. con destino al mercado de Perú",
+   "aviso": "CO1.NTC.7285918"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250009",
+   "contratista": "FA Producciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en las ferias: “47 FIESTAS DEL MUNICIPIO DE ANDALUCÍA” Y “46 FIESTAS PATRONALES DEL MUNICIPIO DE ROL",
+   "aviso": "CO1.NTC.7541026"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250010",
+   "contratista": "Francisco Bueno Restrepo",
+   "objeto": "Suministro de combustible, lubricantes y aditivos para el funcionamiento de los montacargas, planta eléctricas y vehículos que conforman el parque automotor de la Industria de Licores del Valle.",
+   "aviso": "CO1.NTC.7541024"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250011",
+   "contratista": "Comfandi",
+   "objeto": "Prestación de servicios profesionales de un médico y una auxiliar de enfermería para los trabajadores de la Industria de Licores del Valle, con el fin de evitar riesgos de morbi-mortalidad en caso de accidente o enfe",
+   "aviso": "CO1.NTC.7598786"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250012",
+   "contratista": "Sandra Ximena Lopez Velez",
+   "objeto": "Prestación de servicios profesionales de Psicología especializada en salud ocupacional con orientación en seguridad y salud en el trabajo y bienestar organizacional.",
+   "aviso": "CO1.NTC.7560340"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250013",
+   "contratista": "Irley Andrea Rivera Lopez",
+   "objeto": "Prestación de servicios de apoyo a la gestión como técnico administrativo y operativo para la Subgerencia Administrativa.",
+   "aviso": "CO1.NTC.7560350"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250014",
+   "contratista": "Guiovanni Valderrama Tellez",
+   "objeto": "Prestación de servicios profesionales de asesoría y análisis cuantitativo para la Subgerencia Comercial y de Mercadeo",
+   "aviso": "CO1.NTC.7560336"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250015",
+   "contratista": "Gonzalo Manrique Zuluaga",
+   "objeto": "Prestación de servicios profesionales de asesoría jurídica a la Gerencia General y demás niveles directivos en materia de derecho administrativo laboral.",
+   "aviso": "CO1.NTC.7560334"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250016",
+   "contratista": "Eugenio David Martineelli",
+   "objeto": "Prestación de servicios profesionales de asesoría jurídica a la Gerencia General y Secretaría General y Jurídica, en materia de contratación estatal, acto y procedimiento administrativo y responsabilidad fiscal.",
+   "aviso": "CO1.NTC.7560331"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250017",
+   "contratista": "Sistema Judicial Web SAS",
+   "objeto": "Prestación de servicios para la identificación, control, seguimiento y vigilancia, de los procesos judiciales en que forma parte la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.7560348"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250018",
+   "contratista": "OGA-Movimiento Conscinte y Bienestar",
+   "objeto": "Prestación de servicios de un profesional de fisioterapia, con el fin de promover los hábitos saludables y mejorar la salud y bienestar de los trabajadores de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.7560327"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250019",
+   "contratista": "Fundación Delirio",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado “CARPA DELIRIO y PARQUE DE ARTES ESCENICAS PASEO DE LA AURORA”",
+   "aviso": "CO1.NTC.7560344"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250020",
+   "contratista": "Disblanco",
+   "objeto": "Comprar y vender de manera exclusiva por cuenta y riesgo del DISTRIBUIDOR, los productos de la ILV, actuando como agente independiente respecto del proveedor y del cliente, específicamente para el departame",
+   "aviso": "CO1.NTC.7595909"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250021",
+   "contratista": "Gonzalo Manrique Zuluaga",
+   "objeto": "Representar como mandatario judicial a la Industria de Licores del Valle, en los procesos ordinarios laborales promovidos por los trabajadores afiliados a la organización sindical SINTRABECOLICAS.",
+   "aviso": "CO1.NTC.7607634"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250022",
+   "contratista": "Heriberto Valencia Cárdenas",
+   "objeto": "Prestación de servicios profesionales de asesoría financiera especializada a la Gerencia General y Subgerencia Financiera, en temas tributarios",
+   "aviso": "CO1.NTC.7712819"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250023",
+   "contratista": "Gestiones Efectivas GJH SAS",
+   "objeto": "Contratar los servicios de asesoría y elaboración del instrumento archivístico Tablas de Valoración Documental –TVD hasta obtener la aprobación, evaluación técnica y convalidación. La organización, clasificación, o",
+   "aviso": "CO1.NTC.7717835"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250024",
+   "contratista": "Corporación Departamental para la Recreación",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, en la Feria 71 de Candelaria 480 años, a celebrarse en el municipio de Candelaria.",
+   "aviso": "CO1.NTC.7717488"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250025",
+   "contratista": "CH-OB Ingenieria Metalmecanica",
+   "objeto": "Servicio de mantenimiento preventivo y correctivo de los equipos de producción y envasado de licores, con suministro de maquinado de piezas",
+   "aviso": "CO1.NTC.7717490"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250026",
+   "contratista": "Compañía Artistica el Mulato y su Swing Latino SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado “NOCHES DE SWING – MULATO CABARET”",
+   "aviso": "CO1.NTC.7717491"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250027",
+   "contratista": "Seguridad Nápoles Ltda",
+   "objeto": "Prestación de servicios de vigilancia privada en la modalidad fija, para las instalaciones en donde funciona la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.7560358"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250028",
+   "contratista": "Felipe Mondragón Duque",
+   "objeto": "Prestación de servicios de mantenimiento de zonas verdes y jardines, limpieza de canales de agua y canaletas de techos y poda de árboles de la Industria de Licores del Valle.",
+   "aviso": "CO1.NTC.7817221"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250029",
+   "contratista": "Rapiaseso",
+   "objeto": "Prestación del servicio de aseo, atención de cafetería y servicios varios para la Industria de Licores del Valle ubicada en el Km 02 VIA Rozo corregimiento de Palmaseca (Palmira).",
+   "aviso": "CO1.NTC.7598566"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250030",
+   "contratista": "Arecol SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, en los EVENTOS ARENA USC 025",
+   "aviso": "CO1.NTC.7818903"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250031",
+   "contratista": "Transportes Especiales A&S SAS",
+   "objeto": "Contratar el transporte para el personal que labora en la Industria de Licores del Valle en los horarios y eventos que determinen la Gerencia General de la ILV.",
+   "aviso": "CO1.NTC.7818767"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250032",
+   "contratista": "Agencia de Aduanas JF Asociados SAS",
+   "objeto": "Prestación de servicios como agente de aduanas en los diferentes puertos de Colombia para la representación de LA ILV, en las exportaciones de sus productos y envío de muestras para el exterior.",
+   "aviso": "CO1.NTC.7818766"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250033",
+   "contratista": "Translogistics SAS",
+   "objeto": "Prestación de servicios como agente de carga para coordinar la logística con las navieras en los diferentes puertos y cumplir con las exportaciones y envío de muestras al exterior, bajo la modalidad CIF.",
+   "aviso": "CO1.NTC.7818902"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250034",
+   "contratista": "Hubert Ruiz Óptica SAS",
+   "objeto": "Suministro de lentes y monturas para el personal Activo de la Industria de Licores del Valle, en los eventos relacionados con los servicios correctivos y preventivos de salud visual.",
+   "aviso": "CO1.NTC.7818671"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250035",
+   "contratista": "L Y L Produccciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle a través de los servicios artísticos del cantante de talla internacional Willy García, en ferias de los municipios de",
+   "aviso": "CO1.NTC.7818761"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250036",
+   "contratista": "Sarmiento Producciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado “DESPECHONATO” a celebrarse en la ciudad de Cali y Tuluá",
+   "aviso": "CO1.NTC.7818760"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250037",
+   "contratista": "Jair Hernando Aragon Garcia",
+   "objeto": "Representar como mandatario judicial a la Industria de Licores del Valle, en calidad demandada, dentro del proceso laboral ordinario que se adelanta en el Juzgado Segundo Laboral del Circuito de Palmira, con radi",
+   "aviso": "CO1.NTC.7818759"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250038",
+   "contratista": "P&P Marketing SAS",
+   "objeto": "Prestación de s ervicios de publicidad con una agencia digital, para el desarrollo y posicionamiento de las marcas de la ILV en todos los canales digitales",
+   "aviso": "CO1.NTC.7882101"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250039",
+   "contratista": "Sergio Cabrera Abogados",
+   "objeto": "Prestación de servicios profesionales para asesorar, conceptuar y tramitar todo lo relacionado con la propiedad industrial (marcas y patentes), competencia y sanidad pública de los productos de la Industria de Lico",
+   "aviso": "CO1.NTC.7881921"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250040",
+   "contratista": "Fundacion Atenea",
+   "objeto": "S uministro diario de alimentos (almuerzos, cenas, refrigerios), para las personas que laboran o realizan actividades en la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.7775209"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250041",
+   "contratista": "MCT SAS",
+   "objeto": "Prestación del servicio de transporte con acompañamiento, desde las instalaciones de la ILV hasta los diferentes puertos marítimos, aéreos y terrestres de Colombia, con destino a diferentes países a los que export",
+   "aviso": "CO1.NTC.7973753"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250042",
+   "contratista": "Everest Techpark Latam SAS",
+   "objeto": "Prestar el servicio de soporte funcional y técnico de nuestro aplicativo ERP JDEdwards Enterprise One 8.12., con el fin de solucionar los requerimientos de la ILV.",
+   "aviso": "CO1.NTC.7936655"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250043",
+   "contratista": "Producciones Lopez Valencia SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, en",
+   "aviso": "CO1.NTC.7937013"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250044",
+   "contratista": "EST Alianza Tyemporal",
+   "objeto": "Contratar una empresa de servicios temporales que suministre el personal en misión requerido por la ILV para las labores de producción en planta de envasado y producto terminado, según las necesidades de la Su",
+   "aviso": "CO1.NTC.7936760"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250045",
+   "contratista": "FA Producciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado REYES DE LA CANTINA, a realizarse en el municipio de Buga",
+   "aviso": "CO1.NTC.8031532"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250046",
+   "contratista": "Alivi SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en la “Feria de Zarzal 116 años” a celebrarse en el municipio de Zarzal.",
+   "aviso": "CO1.NTC.8031438"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250047",
+   "contratista": "America de Cali S.A.",
+   "objeto": "Fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle a través del patrocinio del equipo",
+   "aviso": "CO1.NTC.8098515"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250048",
+   "contratista": "UT Previsora, Estado y BBVA",
+   "objeto": "Adquirir las pólizas de seguros que amparen los bienes muebles e inmuebles y demás activos e intereses patrimoniales propiedad de la Industria de Licores del Valle, incluidas las pólizas de vida y accidentes person",
+   "aviso": "CO1.NTC.8125813"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250049",
+   "contratista": "UT Estado Vida y Previsora",
+   "objeto": "Adquirir las pólizas de seguros que amparen los bienes muebles e inmuebles y demás activos e intereses patrimoniales propiedad de la Industria de Licores del Valle, incluidas las pólizas de vida y accidentes person",
+   "aviso": "CO1.NTC.8125544"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250050",
+   "contratista": "Inside Media SAs",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, en el concierto “ORIGEN FEST CANDELARIA” a realizarse en el municipio de Candelaria",
+   "aviso": "CO1.NTC.8098461"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250051",
+   "contratista": "Asdeoccidente",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el en el evento denominado “XXXIII COPA AMERICA 2025 Y LA EXPOSICIÓN MUNDIAL EQUINA” a realizarse",
+   "aviso": "CO1.NTC.8098617"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250052",
+   "contratista": "Efectimedios",
+   "objeto": "Alquiler y producción de espacios publicitarios fijos y digitales, ubicados en el Aeropuerto Alfonso Bonilla Aragón con Publicidad de las marcas Blanco del Valle, Origen del Valle y Marques del Valle.",
+   "aviso": "CO1.NTC.8156381"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250053",
+   "contratista": "Everest Techpark Latam SAS",
+   "objeto": "Optimización, modernización y migración del sistema JD Edwards EnterpriseOne de la versión 8.12 hacia la versión 9.2 con su correspondiente soporte",
+   "aviso": "CO1.NTC.8156485"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250054",
+   "contratista": "Consorcio Zona Caribe",
+   "objeto": "Comprar y vender de manera exclusiva por cuenta y riesgo del COMERCIALIZADOR, los productos de la ILV, actuando como agente independiente respecto del proveedor y del cliente, específicamente pa",
+   "aviso": "CO1.NTC.8927446"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250055",
+   "contratista": "CEDELEC Centro De Distribución Eléctrica",
+   "objeto": "Contratar el suministro e instalación a todo costo de las luminarias que están instaladas en",
+   "aviso": "CO1.NTC.8156484"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250056",
+   "contratista": "Quack de Colombia",
+   "objeto": "Prestación de servicios de sonidos e iluminación para los eventos",
+   "aviso": "CO1.NTC.8156579"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250057",
+   "contratista": "Jose Holmes Muñoz",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle a través de los servicios artísticos del DJ Holmes, en ferias y eventos de los municipios del Valle del Cauca",
+   "aviso": "CO1.NTC.8156643"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250058",
+   "contratista": "Digital Advertisement GroupP SAS",
+   "objeto": "Servicio de exhibición de publicidad exterior visual en 12 vallas, con publicidad de los productos de la Industria de Licores del Valle, ubicadas en diferentes sitios de la ciudad de Cali y algunos municipios del Departa",
+   "aviso": "CO1.NTC.8156476"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250059",
+   "contratista": "Fundación Gestion Social para la Paz",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, en",
+   "aviso": "CO1.NTC.8218636"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250061",
+   "contratista": "Inveraires SAS",
+   "objeto": "Mantenimiento preventivo y/o mantenimiento correctivo de los equipos o sistemas de aire acondicionado y de enfriamiento evaporativo instalados en la ILV.",
+   "aviso": "CO1.NTC.8218633"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250062",
+   "contratista": "Inveraires SAS",
+   "objeto": "Compra e instalación de tres (3) aires acondicionados, tipo central para la ILV",
+   "aviso": "CO1.NTC.8218632"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250063",
+   "contratista": "Studio Berdi",
+   "objeto": "Desarrollo de nuevas marcas, renovación de la imagen de la familia de productos de la marca Aguardiente Blanco del Valle sin Azúcar y Aguardiente Origen del Valle Sin Azúcar",
+   "aviso": "CO1.NTC.8218635"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250064",
+   "contratista": "Corporación para la Recreación Popular",
+   "objeto": "Fortalecer la imagen, publicitar, promocionar",
+   "aviso": "CO1.NTC.8218634"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250065",
+   "contratista": "Quack de Colombia",
+   "objeto": "Prestación de servicios BTL, para el desarrollo de la experiencia de marca corporativa de la Industria de Licores del Valle en la feria Expolicores a realizarse en la ciudad de Bogotá",
+   "aviso": "CO1.NTC.8291489"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250066",
+   "contratista": "Luz Piedad Jaramillo Perea",
+   "objeto": "Prestación de servicios de salud para la realización de audiometrías clínicas y elaboración de la dotación de los protectores auditivos anatómicos para los",
+   "aviso": "CO1.NTC.10553112"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250060",
+   "contratista": "Fundación Ensalsate",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, en el espectáculo artístico y cultural denominado “Ensalsate”",
+   "aviso": "CO1.NTC.8291695"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250068",
+   "contratista": "Comercializadora Ruesaa SAS",
+   "objeto": "Compra de equipos y elementos informáticos para la Industria de Licores del Valle.",
+   "aviso": "CO1.NTC.8291690"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250069",
+   "contratista": "Liceth Vanessa Quetama",
+   "objeto": "Prestación de s ervicio de exhibición de publicidad de los productos de la Industria de Licores del Valle, en vallas tipo banderín doble cara, ubicadas en los municipios del Departamento del Valle del Cauca.",
+   "aviso": "CO1.NTC.8343987"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250070",
+   "contratista": "Asociacion Deportivo Cali",
+   "objeto": "Fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle a través del patrocinio del equipo profesional",
+   "aviso": "CO1.NTC.8344266"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250071",
+   "contratista": "Asoferias del Suroccidente Colombiano",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en la versión 67ª de la Feria Exposición de Tuluá a realizarse en el municipio de Tuluá– Valle del Cauca",
+   "aviso": "CO1.NTC.8343991"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250072",
+   "contratista": "Eventiar Agencias SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle a través de los servicios artísticos en el evento “Plazoleta Viva” que se realizará en la ciudad de Cali",
+   "aviso": "CO1.NTC.8343888"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250074",
+   "contratista": "Gonzalo Manrique Zuluaga",
+   "objeto": "Representar como mandatario judicial a la Industria de Licores del Valle, en los procesos ordinarios laborales promovidos por los trabajadores afiliados a la organización sindical SINALTRALIC",
+   "aviso": "CO1.NTC.8343886"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250075",
+   "contratista": "Fundación Altruistas de Corazón Grand",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, en el evento denominado “",
+   "aviso": "CO1.NTC.8384069"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250076",
+   "contratista": "People Pass SAS",
+   "objeto": "Compra de bonos destinados a la adquisición de la dotación de los trabajadores oficiales, según Convenciones Colectivas de Trabajo vigentes y actas extra convencionales",
+   "aviso": "CO1.NTC.8447963"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250077",
+   "contratista": "Producciones Lopez Valencia SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en los eventos “Prefería la Magdalena, Super Palco Ferrocarril y Super Concierto” dentro del marco de la 72ª Fe",
+   "aviso": "CO1.NTC.8448114"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250078",
+   "contratista": "GCQ Enterprises",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en los show artísticos y musicales “Discoteca 40 copas",
+   "aviso": "CO1.NTC.8448206"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250079",
+   "contratista": "Control y Automatización",
+   "objeto": "Prestación de servicios del mantenimiento especializado, para la celda robótica de paletizado que cuenta con un Robot Marca KUKA KR180 R3200 de la Industria de Licores del Valle.",
+   "aviso": "CO1.NTC.8497910"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250080",
+   "contratista": "Inside Media SAs",
+   "objeto": "Suministro de elementos promocionales impresos que se enviará al exterior para recordación de marca",
+   "aviso": "CO1.NTC.8555134"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250081",
+   "contratista": "Olga Gallardo de Aragón",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento “72 Feria Exposición Agropecuaria de Buga” a celebrarse en el municipio de Buga – Valle del Cauca",
+   "aviso": "CO1.NTC.8555139"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250082",
+   "contratista": "Alivi SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado “FESTIVAL LA CLAVE”, a celebrarse en la ciudad de Cali",
+   "aviso": "CO1.NTC.8554547"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250083",
+   "contratista": "Fundacion Vida y Futuro",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento “GRAN DESFILE A CABALLO Y FIESTAS ANIVERSARIAS 190 AÑOS LA VICTORIA VALLE DEL CAUCA” a",
+   "aviso": "CO1.NTC.8540158"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250084",
+   "contratista": "Sarmiento Producciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado “DESPECHONATO A LO CABRON”, a celebrarse en la ciudad de Cali",
+   "aviso": "CO1.NTC.8554156"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250085",
+   "contratista": "Caracol Primera Cadena Radial Colombiana",
+   "objeto": "Transmisión de mensajes publicitarios en radio, alusivos a las marcas de los productos de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.8574642"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250086",
+   "contratista": "Organización Radial Olimpica",
+   "objeto": "Transmisión de mensajes publicitarios en radio, alusivos a las marcas de los productos de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.8574652"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250087",
+   "contratista": "Clip Tecnologia SAS",
+   "objeto": "Compra de una librería robótica de backup TS 2900 para el servidor",
+   "aviso": "CO1.NTC.8574655"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250088",
+   "contratista": "Maseventos SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en los conciertos de “El Andariego y Puppy Santiago en",
+   "aviso": "CO1.NTC.8574740"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250089",
+   "contratista": "Corporación Cultural Arte y Vida",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento “Feria de Cartago 2025” a celebrarse en el municipio de Cartago.",
+   "aviso": "CO1.NTC.8574738"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250090",
+   "contratista": "Nelson David Correa Quintero",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en las “Tradicionales Fiestas del Bordado y del Calado en Ansermanuevo” “Fiestas Cívicas Patronales",
+   "aviso": "CO1.NTC.8646591"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250091",
+   "contratista": "Totaal Marketing Distributei",
+   "objeto": "Compra, importación, distribución,",
+   "aviso": "CO1.NTC.8695635"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250092",
+   "contratista": "Javier Alberto Valdes",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el “Super Concierto de Verano 2025” a celebrarse en el municipio de Florida",
+   "aviso": "CO1.NTC.8646589"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250093",
+   "contratista": "Fundación Alas de Libertas",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento “Ferias de San Roque” a celebrarse en el municipio de Guacarí",
+   "aviso": "CO1.NTC.8646586"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250094",
+   "contratista": "Brigman & Co SRL",
+   "objeto": "Compra, importación, distribución,",
+   "aviso": "CO1.NTC.8695822"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250095",
+   "contratista": "FA Producciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento “Ferias y Fiestas del Campesino” que se realizarán en el Municipio de El Dovio",
+   "aviso": "CO1.NTC.8695639"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250096",
+   "contratista": "Arecol SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en los eventos “Arena USC 2025” que se realizarán en la ciudad de Cali.",
+   "aviso": "CO1.NTC.8695820"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250097",
+   "contratista": "Asociación Colombiana de Empresas",
+   "objeto": "Coordinar y ejecutar el programa de recuperación de envases y empaques para el sector de licores (ReLic), en atención a los requerimientos de la Resolución 1407 de 2018 modificada por la Resolución 1342 de 202",
+   "aviso": "CO1.NTC.8696581"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250098",
+   "contratista": "Omnia Technologies Omega Packing",
+   "objeto": "Contratar el servicio técnico de mantenimiento especializado para las dos etiquetadoras marca P.E. Labellers y dos inspectores automáticos marca E2M, de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.8722253"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250099",
+   "contratista": "Federación Nacional de Comerciantes",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el “Festival de verano de la familia tendera 2025” a celebrarse el 27 de agosto de 2025 en la ciuda",
+   "aviso": "CO1.NTC.8695634"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250100",
+   "contratista": "Quack de Colombia",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento “D´Parche en Jamundí” que se realizará en Jamundí.",
+   "aviso": "CO1.NTC.8695631"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250101",
+   "contratista": "L Y L Produccciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle a través de los servicios artísticos del cantante de talla internacional Willy García, en la feria del mun",
+   "aviso": "CO1.NTC.8695537"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250102",
+   "contratista": "Alivi SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el “XXXV Festival Folclórico” que se realizará en el Municipio de Buenaventura",
+   "aviso": "CO1.NTC.8695536"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250103",
+   "contratista": "Grupo Empresarial Giraldo SAS",
+   "objeto": "Comprar y vender de manera exclusiva por cuenta y riesgo del COMERCIALIZADOR, los productos de la ILV, actuando como agente independiente respecto del proveedor y del cliente, específicamente para el depa",
+   "aviso": "CO1.NTC.8771300"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250104",
+   "contratista": "Radio Cadena Nacional SAS",
+   "objeto": "Transmisión de mensajes publicitarios en radio, alusivos a las marcas de los productos de la Industria de Licores del Valle.",
+   "aviso": "CO1.NTC.8771485"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250105",
+   "contratista": "BKF International SAS",
+   "objeto": "Prestación de servicios de auditoría externa y revisoría fiscal para la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.8771516"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250106",
+   "contratista": "Jair Hernando Aragon Garcia",
+   "objeto": "Representar como mandatario judicial a la Industria de Licores del Valle, en calidad demandada, dentro del proceso laboral ordinario que se adelanta en el Juzgado Sexto Laboral del Circuito de Cali, con radicado No",
+   "aviso": "CO1.NTC.8771513"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250107",
+   "contratista": "Signos Media SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle a través de los servicios artísticos en el evento “Plazoleta Viva” que se realizará en la ciudad de Cali y en el Prim",
+   "aviso": "CO1.NTC.8904387"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250108",
+   "contratista": "Jair Hernando Aragon Garcia",
+   "objeto": "Representar como mandatario judicial a la Industria de Licores del Valle, en calidad demandada, dentro del proceso laboral ordinario que se adelanta en el Juzgado Primero Laboral del Circuito de Palmir",
+   "aviso": "CO1.NTC.8904627"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250109",
+   "contratista": "Signos Media SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, marca corporativa a través de un operador de eventos que garantice la implementación de estrategias en los d",
+   "aviso": "CO1.NTC.8904702"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250110",
+   "contratista": "Inside Media SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en la 29 Feria de Yumbo-Valle, a realizarse en el municipio de Yumbo.",
+   "aviso": "CO1.NTC.8924840"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250111",
+   "contratista": "Maseventos",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento internacional de salsa \"El Duelo\" a realizarse en la ciudad de Cali",
+   "aviso": "CO1.NTC.8904623"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250112",
+   "contratista": "Disblanco",
+   "objeto": "Comprar y vender de manera exclusiva por cuenta y riesgo del COMERCIALIZADOR, los productos de la ILV, actuando como agente independiente respecto del proveedor y del cliente, específicamente para el depa",
+   "aviso": "CO1.NTC.9005613"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250113",
+   "contratista": "Julio y Luis SAS",
+   "objeto": "Contratar bajo la modalidad de precios unitarios sin fórmula de reajuste las obras de mantenimiento y adecuación para las instalaciones de la industria de licores del valle ubicada en el km 2 vía rozo corregimiento d",
+   "aviso": "CO1.NTC.8845250"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250114",
+   "contratista": "Francisco Javier Gil Gomez",
+   "objeto": "Representar como apoderado judicial a la Industria de Licores del Valle, dentro del proceso arbitral promovido por la sociedad AMBIOCOM S.A.S., ante el Centro de Conciliación, Arbitraje y Amigable Composición d",
+   "aviso": "CO1.NTC.9005478"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250115",
+   "contratista": "IBO Group International SAS",
+   "objeto": "Prestar los servicios para realizar el inventario, plaqueteo y avaluó de los bienes de la Industria de licores de acuerdo con las especificaciones técnicas",
+   "aviso": "CO1.NTC.9005618"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250116",
+   "contratista": "Colombiana de Comercialización SAS",
+   "objeto": "Comprar y vender de manera exclusiva por cuenta y riesgo de EL DISTRIBUIDOR, los productos de la ILV, actuando como agente independiente respecto del proveedor y del cliente, específicamente para el Departa",
+   "aviso": "CO1.NTC.10195911"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250117",
+   "contratista": "EME al Cubo SAS",
+   "objeto": "Realizar la revisión y evaluación de las condiciones técnicas de la estructura del salón de envasado y preparación, bodega de almacén general y bodega de producto terminado",
+   "aviso": "CO1.NTC.9038925"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250118",
+   "contratista": "Francisco Javier Gil Gomez",
+   "objeto": "Representar como apoderado judicial a la Industria de Licores del Valle, en la presentación de las demandas ante la DIAN",
+   "aviso": "CO1.NTC.9038289"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250119",
+   "contratista": "Promo Paramo SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado “Shakira en Cali 25 y 26 octubre”, a celebrarse en la ciudad de Cali",
+   "aviso": "CO1.NTC.9040875"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250120",
+   "contratista": "FA Producciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en los eventos “",
+   "aviso": "CO1.NTC.9040873"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250121",
+   "contratista": "Ernst & Young SAS",
+   "objeto": "Prestación de servicios de consultoría para determinar un proceso de transformación organizacional.",
+   "aviso": "CO1.NTC.8931311"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250122",
+   "contratista": "Modulor Compañía SAS",
+   "objeto": "Suministro, instalación y adecuaciones de puestos de trabajo en sistema modular de oficina abierta y cerrada e instalación de redes para las dependencias de la Subgerencia Financiera.",
+   "aviso": "CO1.NTC.8961288"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250123",
+   "contratista": "Sarmiento Producciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado “3 TRIPLETAS”, a celebrarse en la ciudad de Cali",
+   "aviso": "CO1.NTC.9212491"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250124",
+   "contratista": "Corfecali",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle la “68 FERIA DE CALI” a celebrarse en la ciudad de Cali",
+   "aviso": "CO1.NTC.9262288"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250125",
+   "contratista": "Inside Media SAs",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, en los diferentes eventos que se realizaran en el Departamento del Valle del Cauca, que permitan g",
+   "aviso": "CO1.NTC.9212703"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250126",
+   "contratista": "Jair Hernando Aragon Garcia",
+   "objeto": "Representar como mandatario judicial a la Industria de Licores del Valle, dentro del proceso ordinario laboral de primera instancia instaurado por el señor Oscar Fernández que se adelanta en el Juzgado Doce Labor",
+   "aviso": "CO1.NTC.9214348"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250127",
+   "contratista": "Corporación Arte y Vida",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento “",
+   "aviso": "CO1.NTC.9262286"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250128",
+   "contratista": "People Pass SAS",
+   "objeto": "Compra de tarjetas PREMIO (tarjetas de regalo) para los hijos menores hasta los 16 años de los servidores públicos, de la Industria de Licores del Valle.",
+   "aviso": "CO1.NTC.9375607"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250129",
+   "contratista": "Disblanco",
+   "objeto": "Comprar y vender de manera exclusiva por cuenta y riesgo del COMERCIALIZADOR, los productos de la ILV, actuando como agente independiente respecto del proveedor y del cliente, específicamente para el depa",
+   "aviso": "CO1.NTC.9375601"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250130",
+   "contratista": "Inveraires SAS",
+   "objeto": "Compra e instalación de cinco (5) aires acondicionados, tipo central para la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.9375611"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250131",
+   "contratista": "Entretenimiento y Distribuciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en los eventos “Conciertos Feria de Cali Zona 40” a celebrarse en la ciudad de Cali",
+   "aviso": "CO1.NTC.9375612"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250132",
+   "contratista": "Arecol",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en los eventos",
+   "aviso": "CO1.NTC.9375613"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250133",
+   "contratista": "Maseventos SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en el evento a realizarse en “Living Cantina de la Feria” y los eventos de “Conciertos 128” a realizarse en la Ciudad de Ca",
+   "aviso": "CO1.NTC.9375617"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250134",
+   "contratista": "Inversiones la Boqueria SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en el evento a realizarse en",
+   "aviso": "CO1.NTC.9375618"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250135",
+   "contratista": "Corporación para la Recreación Popular",
+   "objeto": "Fortalecer la imagen, publicitar, promocionar y rotar los productos de la Industria de Licores del Valle, en los eventos a realizarse en la “Viejoteca del Acuaparque de la Caña”, en el marco de la Feria de Cali",
+   "aviso": "CO1.NTC.9375621"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250136",
+   "contratista": "Compañía Artistica el Mulato y Su Swing",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en los eventos “Mulato Cabaret” en el marco de la Feria de Cali",
+   "aviso": "CO1.NTC.9375173"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250137",
+   "contratista": "Grupo PPAG SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en las “Casetas Poker” en el marco de la Feria de Cali.",
+   "aviso": "CO1.NTC.9375175"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250138",
+   "contratista": "Stage Eventos y Producciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en el “Ultimo Baile Tour 2025” en el marco de la Feria de Cali",
+   "aviso": "CO1.NTC.9375178"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250139",
+   "contratista": "Alivi SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en el evento “SUPERCONCIERTO FERIA DE CALI",
+   "aviso": "CO1.NTC.9375177"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250140",
+   "contratista": "Cantina la 15 SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en los eventos",
+   "aviso": "CO1.NTC.9375634"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250141",
+   "contratista": "GCQ Enterprises Sas",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en los eventos a realizarse en la",
+   "aviso": "CO1.NTC.9375179"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250142",
+   "contratista": "Marlon Stevens Bonilla Herrera",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en el evento “Fiesta Blanca” a celebrarse en la ciudad de Cali",
+   "aviso": "CO1.NTC.9375181"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250143",
+   "contratista": "Corporacion Universal Beverage",
+   "objeto": "Compra, importación, distribución, comercialización y venta de los productos de la Industria de Licores del Valle, con destino a la",
+   "aviso": "CO1.NTC.9375182"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250144",
+   "contratista": "Alivi SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en el evento",
+   "aviso": "CO1.NTC.9375523"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250145",
+   "contratista": "Inside Media SAs",
+   "objeto": "Prestación de servicios de impulso y modelos profesionales de protocolo con el propósito de fortalecer la marca y garantizar la exhibición de la imagen de los productos de la Industria de Licores del Valle, en los dife",
+   "aviso": "CO1.NTC.9375716"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250146",
+   "contratista": "Imaginarte Marketing SAS",
+   "objeto": "Activación de marca, posicionamiento,",
+   "aviso": "CO1.NTC.9375718"
+  },
+  {
+   "vigencia": 2025,
+   "numero": "20250148",
+   "contratista": "Prensa y Entretenimient Agencia de",
+   "objeto": "Servicio de dirección artística integral y producción escénica del espectáculo público de las artes escénicas (EPAE) “FIESTAS DE MI PUEBLO - FERIA DE CALI” 2025”, a celebrarse en la ciudad de Cali",
+   "aviso": "CO1.NTC.9375719"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260001",
+   "contratista": "UT Estado vida y Previsora",
+   "objeto": "Adquirir el programa de seguros que amparen los intereses patrimoniales actuales y futuros, así como los bienes propiedad de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.9623215"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260002",
+   "contratista": "UT Previsora, Estado y Mapfre",
+   "objeto": "Adquirir el programa de seguros que amparen los intereses patrimoniales actuales y futuros, así como los bienes propiedad de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.9623285"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260003",
+   "contratista": "SOS Activos",
+   "objeto": "Prestación del servicio de salud “Plan Complementario Familiar” (Urgencia Hospitalización y Cirugía) para el grupo basico de los familaires de los trabajadores activos de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.9684536"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260004",
+   "contratista": "SOS Jubilados",
+   "objeto": "Prestación del servicio de salud “Plan Complementario Familiar” (Urgencia Hospitalización y Cirugía) para el grupo basico de los familiares de los jubilados de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.9623818"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260005",
+   "contratista": "Allianz",
+   "objeto": "Prestación del servicio de salud “Plan Complementario Familiar” (Urgencia Hospitalización y Cirugía) para los familiares de los jubilados de la Industria de Licores del Valle, con preexistencias",
+   "aviso": "CO1.NTC.9624104"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260006",
+   "contratista": "Seguridad Nápoles",
+   "objeto": "Prestación de servicios de vigilancia privada en la modalidad fija, para las instalaciones en donde funciona la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.9624301"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260007",
+   "contratista": "Transportes Especiales A&S SAS",
+   "objeto": "Contratar el transporte para el personal que labora en la Industria de Licores del Valle en los horarios y eventos que determine la Gerencia General de la ILV",
+   "aviso": "CO1.NTC.9684075"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260008",
+   "contratista": "Rapiaseo",
+   "objeto": "Prestación del servicio de aseo, atención de cafetería y servicios varios para la Industria de Licores del Valle ubicada en el Km 02 VIA Rozo corregimiento de Palmaseca (Palmira).",
+   "aviso": "CO1.NTC.9684316"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260009",
+   "contratista": "C & O Group SAS",
+   "objeto": "Suministro diario de alimentos (almuerzos, cenas, refrigerios), para las personas que laboran en la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.9997025"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260010",
+   "contratista": "Inside Media SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, en los diferentes eventos que se realizaran en el Departamento del Valle del Cauca, que permitan garantizar el posicionamiento de marc",
+   "aviso": "CO1.NTC.9684283"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260011",
+   "contratista": "Imaginarte Marketing SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en el evento “Fiestas de Marina – 86 años” a celebrarse en el Corregimiento la Marina – Tuluá.",
+   "aviso": "CO1.NTC.9997198"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260012",
+   "contratista": "Heriberto Valencia Cardenas",
+   "objeto": "Prestación de servicios profesionales de asesoría financiera especializada a la Industria de Licores del Valle.",
+   "aviso": "CO1.NTC.10021935"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260013",
+   "contratista": "FA Producciones SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en la CELEBRACIÓN 450 AÑOS DE FUNDACIÓN DEL MUNICIPIO DE ROLDANILLO Y FERIA AGROINDUSTRIAL Y EQUINA GRADO B a celebra",
+   "aviso": "CO1.NTC.10022017"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260014",
+   "contratista": "Guionanni Valderrama Tellez",
+   "objeto": "Prestación de servicios profesionales de asesoría y análisis cuantitativo para la Subgerencia Comercial y de Mercadeo",
+   "aviso": "CO1.NTC.10022125"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260015",
+   "contratista": "Eugenio David Martineelli",
+   "objeto": "Prestación de servicios profesionales de asesoría a las diversas actividades contractuales de la Industria de Licores del Valle y apoyo a la actualización del manual de contratación.",
+   "aviso": "CO1.NTC.10022039"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260016",
+   "contratista": "Gonzalo Manrique Zuluaga",
+   "objeto": "Prestación de servicios profesionales de asesoría laboral para la Industria de Licores del Valle.",
+   "aviso": "CO1.NTC.10022047"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260017",
+   "contratista": "Sistema Judicial Web SAS",
+   "objeto": "Prestación de servicios para la identificación, control, seguimiento y vigilancia, de los procesos judiciales en que forma parte la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.10022154"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260018",
+   "contratista": "Oracle de Colombia Ltda.",
+   "objeto": "Actualización y renovación del soporte técnico de las bases de datos Oracle en el ERP JD EDWARDS",
+   "aviso": "CO1.NTC.10039711"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260019",
+   "contratista": "BKF International SAS",
+   "objeto": "Prestación de servicios de auditoría externa y revisoría fiscal para la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.10039605"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260020",
+   "contratista": "Sabia Asociados SAS",
+   "objeto": "Prestación de servicios de mantenimiento de zonas verdes y jardines, limpieza de canales de techos y poda de árboles de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.10104301"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260021",
+   "contratista": "Comfandi",
+   "objeto": "Prestación de servicios de suministro de talento humano en salud, mediante la provisión de un (1) médico y un (1) y un (1) profesional de enfermería para los trabajadores de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.10039634"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260022",
+   "contratista": "Fundación Ensalsate",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, en el espectáculo artístico y cultural denominado “Ensalsate",
+   "aviso": "CO1.NTC.10039733"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260024",
+   "contratista": "Agencia de Aduanas JF Asociados",
+   "objeto": "Prestación de servicios como agente de aduanas en los diferentes puertos y aeropuertos (excepto el Aeropuerto de Cali) de Colombia para gestionar los trámites relacionados con las exportaciones de productos y envío de muestras.",
+   "aviso": "CO1.NTC.10039398"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260025",
+   "contratista": "Francisco Gil Gomez",
+   "objeto": "P restación de servicios profesionales especializados para asesoría y acompañamiento jurídico en diversas áreas del derecho en la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.10039587"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260026",
+   "contratista": "Fundacion Delirio",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado “CARPA DELIRIO y PARQUE DE ARTES ESCENICAS PASEO DE LA AURORA”",
+   "aviso": "CO1.NTC.10040202"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260027",
+   "contratista": "Everest Teachpack",
+   "objeto": "Prestar el servicio de soporte y mantenimiento del software ERP JDEdwards Enterprise.",
+   "aviso": "CO1.NTC.10040188"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260028",
+   "contratista": "Translogistics SAS",
+   "objeto": "Prestación de servicios como agente de carga para coordinar la logística con las navieras en los diferentes puertos y cumplir con las exportaciones y envío de muestras al exterior, bajo la modalidad CIF",
+   "aviso": "CO1.NTC.10042251"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260029",
+   "contratista": "Compañía Artistica el Mulato",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado “NOCHES DE SWING – MULATO CABARET”.",
+   "aviso": "CO1.NTC.10042049"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260030",
+   "contratista": "EST Alianza Temporal",
+   "objeto": "Contratar una empresa de servicios temporales que suministre el personal en misión requerido por la ILV para las labores de producción en planta de envasado y producto terminado, según las necesidades de la Subgerencia de Producción",
+   "aviso": "CO1.NTC.10042063"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260031",
+   "contratista": "Sergio Cabrera Abogados",
+   "objeto": "Prestación de servicios profesionales para asesorar, conceptuar y tramitar todo lo relacionado con la propiedad industrial (marcas y patentes), competencia y sanidad pública de los productos de la Industria de Licores del Valle, a nivel nacio",
+   "aviso": "CO1.NTC.10042374"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260032",
+   "contratista": "CW Media Group",
+   "objeto": "Prestación de s ervicios profesionales marketing",
+   "aviso": "CO1.NTC.10042296"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260033",
+   "contratista": "Imaginarte Marketing SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, marca corporativa de la empresa, en los eventos de gran magnitud en el departamento del Valle y a nivel nacional.",
+   "aviso": "CO1.NTC.10022061"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260034",
+   "contratista": "Inside Media SAS",
+   "objeto": "Prestación de s ervicios profesionales de agencia de",
+   "aviso": "CO1.NTC.10042503"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260035",
+   "contratista": "Eduardo Botero Soto SAS",
+   "objeto": "Prestación del servicio de transporte de mercancía con acompañamiento, desde las instalaciones de la Industria de Licores del Valle, hasta los diferentes puertos marítimos, aéreos y terrestres ubicados en el territorio nacional, con destino a",
+   "aviso": "CO1.NTC.10042400"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260037",
+   "contratista": "Imaginarte Marketing SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en diversas ferias municipales del departamento del Valle del Cauca.",
+   "aviso": "CO1.NTC.10042608"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260038",
+   "contratista": "Ingeniare Projects SAS",
+   "objeto": "Elaborar el diseño de ingeniería de detalle (planos precisos, diseños y especificaciones técnicas detalladas) que servirán de guía para la modernización y ampliación de la capacidad productiva del área de Preparación",
+   "aviso": "CO1.NTC.10042532"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260039",
+   "contratista": "Signos Media SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle, marca corporativa de la empresa, en los diferentes eventos que se realizaran en el Valle y a nivel nacional, que permitan garantizar la in",
+   "aviso": "CO1.NTC.10042544"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260040",
+   "contratista": "Dona SAS",
+   "objeto": "Prestación de servicios de mantenimiento especializado para las dos etiquetadoras marca P.E. Labellers, de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.10042555"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260041",
+   "contratista": "Imporsystem SAS",
+   "objeto": "Mantenimiento preventivo y correctivo de los equipos o sistemas de aire acondicionado y de enfriamiento evaporativo instalados en la ILV.",
+   "aviso": "CO1.NTC.10042918"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260042",
+   "contratista": "Avances Tecnologicos",
+   "objeto": "Prestación de servicio de mantenimiento preventivo y/o correctivo con suministro de repuestos para el Sistema de CCTV de la ILV",
+   "aviso": null
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260043",
+   "contratista": "Signos Media SAS",
+   "objeto": "Servicio de agencia de medios ATL (Above The Line) para desarrollar y ejecutar la estrategia de comunicación de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.10042741"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260044",
+   "contratista": "CAV Service División SAS",
+   "objeto": "Prestación de servicios del mantenimiento especializado, para la celda robótica de paletizado que cuenta con un Robot Marca KUKA KR180 R3200 de LA ILV.",
+   "aviso": "CO1.NTC.10042756"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260045",
+   "contratista": "CH-OB Ingenieria Metalmecanica",
+   "objeto": "Prestación servicio de mantenimiento preventivo y correctivo de los equipos de producción y envasado de licores, con suministro de maquinado de piezas",
+   "aviso": "CO1.NTC.10129288"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260046",
+   "contratista": "MGB Distributors",
+   "objeto": "Compra, importación, distribución, comercialización y venta de los productos de la Industria de Licores del Valle, con destino al mercado de",
+   "aviso": "CO1.NTC.10164816"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260047",
+   "contratista": "Latin Food US CORP",
+   "objeto": "Compra, importación, distribución, comercialización y venta de los productos de la Industria de Licores del Valle, con destino al mercado de",
+   "aviso": "CO1.NTC.10131508"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260048",
+   "contratista": "Winery",
+   "objeto": "Compra, importación, distribución, comercialización y venta de los productos de la Industria de Licores del Valle, con destino a la república de Panamá sin exclusividad.",
+   "aviso": "CO1.NTC.10130999"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260049",
+   "contratista": "Seguridad Nápoles",
+   "objeto": "Prestación de servicios de vigilancia privada",
+   "aviso": "CO1.NTC.10138413"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260050",
+   "contratista": "Luvaga SAS",
+   "objeto": "Suministro de Insumos para Planta de Preparación de Licores y Planta de Envasado en la modalidad fija, para las instalaciones y",
+   "aviso": "CO1.NTC.10131322"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260051",
+   "contratista": "Quimpac Colombia SA",
+   "objeto": "Suministro de Insumos para Planta de Preparación de Licores y Planta de Envasado",
+   "aviso": "CO1.NTC.10131322"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260052",
+   "contratista": "Transportes Especiales A&S SAS",
+   "objeto": "Prestación de servicio de transporte para el personal que labora en la Industria de Licores del Valle en los horarios y eventos que determinen la Gerencia General de la ILV",
+   "aviso": "CO1.NTC.10164819"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260053",
+   "contratista": "C & O Group SAS",
+   "objeto": "Suministro diario de alimentos (almuerzos, cenas, refrigerios), para las personas que laboran o realizan actividades en la Industria de Licores del Valle.",
+   "aviso": "CO1.NTC.10172345"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260054",
+   "contratista": "Rapiaseo",
+   "objeto": "Prestación del servicio de aseo, limpieza, atención de cafetería y servicios varios en las instalaciones de la Industria de Licores del Valle",
+   "aviso": "CO1.NTC.10195015"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260055",
+   "contratista": "Imaginarte Marketing SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en las celebraciones masivas del mundial FIFA 2026 a celebrarse en los diferentes canales de los municipios del Departamento del Valle",
+   "aviso": "CO1.NTC.10433615"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260056",
+   "contratista": "Arecol SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores en los eventos “Copa del Mundo en la Arena USC” a celebrarse en la Ciudad de Cali",
+   "aviso": "CO1.NTC.10433389"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260057",
+   "contratista": "Entretenimiento y Distribuciones",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en el evento denominado “LIVING WORLD CUP 2026” a celebrarse en la discoteca Living del municipio de Yumbo",
+   "aviso": "CO1.NTC.10433495"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260058",
+   "contratista": "AFV Grupo Empresarial",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en los denominados eventos “FAN FEST MUNDIAL 2026” a celebrarse en diferentes puntos del departamento del Valle",
+   "aviso": "CO1.NTC.10433400"
+  },
+  {
+   "vigencia": 2026,
+   "numero": "20260059",
+   "contratista": "Eventiar Agencia SAS",
+   "objeto": "Patrocinio y fortalecimiento de la marca e imagen de los productos de la Industria de Licores del Valle en los denominados eventos “FAN FEST MUNDIAL 2026” a celebrarse en la Plazoleta Compartir de Cali.",
+   "aviso": "CO1.NTC.10433807"
+  }
+ ]
+}
