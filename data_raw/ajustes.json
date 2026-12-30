@@ -1,4 +1,89 @@
 {
-  "_nota": "Datos leídos a mano en los PDF de SECOP. Clave = número del contrato u orden como sale en el tablero. Campos opcionales: contratista, inicio, fin (AAAA-MM-DD), adicion (pesos), dias (prórroga en días). Luego: node scripts/build.mjs",
-  "_ejemplo": { "20260043": { "adicion": 0, "dias": 0 } }
+ "20250022": {
+  "adicion": 23750000,
+  "dias": 92,
+  "inicio": "2025-02-14",
+  "fin": "2025-10-31",
+  "nota": "La prórroga fue de tres meses: del 31 de julio al 31 de octubre de 2025."
+ },
+ "20250029": {
+  "adicion": -1332106,
+  "dias": 0,
+  "nota": "La modificación disminuyó el valor en $1.332.106: quedó en $371.150.235."
+ },
+ "20250038": {
+  "adicion": 200000000,
+  "dias": 0,
+  "inicio": "2025-03-12",
+  "fin": "2025-12-31"
+ },
+ "20250042": {
+  "adicion": 89250000,
+  "dias": 0,
+  "inicio": "2025-03-25",
+  "fin": "2025-12-31"
+ },
+ "20250044": {
+  "sinMods": true,
+  "nota": "El adjunto «MODIFICACION 01 20250029» que aparece en este proceso corresponde al contrato 20250029."
+ },
+ "20250069": {
+  "adicion": 0,
+  "dias": 17,
+  "inicio": "2025-06-17",
+  "fin": "2025-12-17",
+  "nota": "La modificación amplió el plazo del 30 de noviembre al 17 de diciembre de 2025, sin cambiar el valor."
+ },
+ "20250106": {
+  "adicion": 0,
+  "dias": 0,
+  "nota": "La modificación solo corrigió un error de digitación en el valor (de $7.717.500 a $7.117.500)."
+ },
+ "20260029": {
+  "adicion": 70000000,
+  "dias": 0,
+  "inicio": "2026-02-03",
+  "fin": "2026-12-19",
+  "nota": "El nombre del archivo de modificación dice 20260026, pero el documento es de este contrato."
+ },
+ "20260032": {
+  "adicion": 75000000,
+  "dias": 0,
+  "inicio": "2026-01-30",
+  "fin": "2026-12-31"
+ },
+ "20260037": {
+  "adicion": 150190000,
+  "dias": 0,
+  "inicio": "2026-02-13",
+  "fin": "2026-06-30"
+ },
+ "20260043": {
+  "adicion": 110985021,
+  "dias": 90,
+  "inicio": "2026-02-02",
+  "fin": "2026-09-30",
+  "nota": "Cuatro modificaciones: la 1 y la 4 ampliaron el plazo (del 30 de junio al 30 de julio y luego al 30 de septiembre de 2026), la 2 redistribuyó el presupuesto y la 3 adicionó $110.985.021."
+ },
+ "20260052": {
+  "sinMods": true,
+  "nota": "El adjunto «MODIFICACION 01 20260052» es en realidad la modificación 4 del contrato 20260043, subida a este proceso por error."
+ },
+ "_nota": "Datos leídos en los PDF de modificación de SECOP. Clave = número del contrato u orden como sale en el tablero. Campos opcionales: contratista, inicio, fin (AAAA-MM-DD), adicion (pesos; negativa si disminuye), dias (prórroga en días), nota (texto que sale en el detalle). Luego: node scripts/build.mjs",
+ "OB26000026": {
+  "adicion": 4155969998,
+  "dias": 0,
+  "inicio": "2026-02-10",
+  "fin": "2026-12-31",
+  "nota": "Es el contrato 20260023. La modificación n.º 1 le adicionó $4.155.969.998, registrados como la orden OB26000050. Aquí la adición se muestra como referencia; en el total se cuenta una sola vez, en OB26000050."
+ },
+ "OB25000013": {
+  "nota": "No se pudo saber el contratista: los documentos publicados en este proceso son de otra orden, la OS25000013."
+ },
+ "OS25000032": {
+  "nota": "El registro presupuestal adjunto es de otra orden (OS25000031). El contratista se leyó en la orden firmada."
+ },
+ "OB26000050": {
+  "dias": 0
+ }
 }

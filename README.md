@@ -18,10 +18,10 @@ Los filtros quedan en la dirección de la página, así que una consulta se comp
 
 ## Límites que conviene conocer
 
-- **Adiciones y prórrogas:** la ILV no las publica como dato, solo como archivos adjuntos. «No reporta» no significa que no existan.
-- **Contratista:** cientos de órdenes, casi todas de 2025, no lo traen en datos abiertos ni en la web.
+- **Adiciones y prórrogas:** la ILV no las publica como dato, solo como archivos adjuntos. Se leyeron los PDF de modificación encontrados y no se suman al valor contratado, salvo la de Peldar, que tiene orden propia. «No reporta» no significa que no existan.
+- **Contratista:** 291 órdenes, casi todas de 2025, no lo traían en datos abiertos ni en la web; se leyó en el registro presupuestal o en la orden firmada. Faltan 3: OB25000013, OS25000147 y OS26000071.
 - **Valor:** es lo contratado o publicado, no lo pagado.
-- **Adición a Peldar (OB26000050) y compra a UT Dodoline (OP25000089 + OP26000001):** la relación entre esas órdenes se dedujo de los nombres de los adjuntos y de los valores.
+- **Compra a UT Dodoline (OP25000089 + OP26000001):** la relación entre esas dos órdenes se dedujo de los nombres de los adjuntos y de los valores.
 - El crédito de tesorería y los contratos de distribución (sin cuantía) aparecen en la tabla, pero no suman.
 
 Los registros excluidos y su motivo están en el sitio y en `docs/data/contratos.json`.
@@ -36,7 +36,8 @@ node scripts/build.mjs   # depura, valida y genera docs/data/
 node scripts/serve.js    # vista local en http://localhost:8080
 ```
 
-- `data_raw/ajustes.json`: datos leídos a mano en los PDF de SECOP (contratista, fechas, adición, prórroga). Tienen prioridad sobre los demás.
+- `data_raw/ajustes.json`: datos leídos a mano en los PDF de SECOP de modificación (fechas, adición, prórroga y notas). Tienen prioridad sobre los demás.
+- `data_raw/contratistas_registro.json`: contratistas leídos en los registros presupuestales y órdenes firmadas.
 - `data_raw/web_ilv.json`: relación de contratos de la web de la ILV, extraída de sus dos PDF.
 - `data_raw/contratistas_adjuntos.json`: contratistas leídos del nombre de los adjuntos.
 

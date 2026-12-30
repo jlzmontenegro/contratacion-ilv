@@ -20,14 +20,14 @@
   const SIN = '__sin';
   const VALORES = { '': ['Todos', () => true], a: ['Menos de $50 millones', (v) => v < 5e7], b: ['$50 a $200 millones', (v) => v >= 5e7 && v < 2e8], c: ['$200 a $1.000 millones', (v) => v >= 2e8 && v < 1e9], d: ['Más de $1.000 millones', (v) => v >= 1e9] };
   const MODS = { '': ['Todos', () => true], si: ['Con modificación o adición', (r) => r.tieneMod], dinero: ['Con adición en dinero conocida', (r) => r.adicion > 0], no: ['Sin modificación publicada', (r) => !r.tieneMod] };
-  const FUENTE = { secop: 'SECOP II', web: 'Web de la ILV', adjunto: 'Nombre de los documentos adjuntos en SECOP II', manual: 'Lectura del contrato en PDF' };
+  const FUENTE = { secop: 'SECOP II', web: 'Web de la ILV', registro: 'Registro presupuestal u orden firmada (PDF en SECOP II)', adjunto: 'Nombre de los documentos adjuntos en SECOP II', manual: 'Lectura del contrato en PDF' };
   const DEF = { anio: 'todos', q: '', cat: '', con: '', tipo: '', estado: '', mod: '', valor: '', desde: '', hasta: '' };
 
   // ---------- Formato ----------
   const nf = new Intl.NumberFormat('es-CO');
   const f1 = new Intl.NumberFormat('es-CO', { maximumFractionDigits: 1 });
   const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
-  const cop = (v) => '$' + nf.format(Math.round(v));
+  const cop = (v) => (v < 0 ? '-$' : '$') + nf.format(Math.abs(Math.round(v)));
   const partes = (v) => (v >= 1e9 ? ['$' + (v < 1e11 ? f1.format(v / 1e9) : nf.format(Math.round(v / 1e9))), 'mil millones'] : v >= 1e6 ? ['$' + nf.format(Math.round(v / 1e6)), 'millones'] : [cop(v), 'pesos']);
   const copLargo = (v) => { const [n, u] = partes(v); return u === 'pesos' ? n : `${n} ${u}`; };
   const copCorto = (v) => (v >= 1e9 ? `$${f1.format(v / 1e9)} mil M` : v >= 1e6 ? `$${nf.format(Math.round(v / 1e6))} M` : cop(v));
@@ -47,13 +47,13 @@
     return r.fin < HOY ? 'Plazo vencido' : 'En ejecución';
   };
   const ROWS = D.contratos.map((r) => ({
-    ...r, estado: estadoDe(r), fecha: r.firma || r.pub || '', tieneMod: r.mods.length > 0 || r.adicion > 0 || r.dias > 0,
+    ...r, estado: estadoDe(r), fecha: r.firma || r.pub || '', tieneMod: r.mods.length > 0 || !!r.adicion || r.dias > 0,
     _t: norm([r.num, r.ref, r.obj, r.con, r.cat].join(' '))
   }));
   const POR = new Map(ROWS.map((r) => [r.num, r]));
   const docUrl = (id) => `https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=${encodeURIComponent(id)}&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier=`;
-  const txtAdicion = (r) => (r.adicion > 0 ? cop(r.adicion) : r.esAdicionDe ? `Es la adición de ${r.esAdicionDe}` : r.mods.length ? 'Con modificación; valor no publicado' : r.dias !== null ? '$0' : 'No reporta');
-  const txtTiempo = (r) => (r.dias > 0 ? `+${plural(r.dias, 'día', 'días')}` : r.mods.length ? 'Con modificación; plazo no publicado' : r.dias === 0 ? '0 días' : 'No reporta');
+  const txtAdicion = (r) => (r.adicion !== null ? cop(r.adicion) : r.esAdicionDe ? `Es la adición de ${r.esAdicionDe}` : r.mods.length ? 'Con modificación; valor no publicado' : r.dias !== null ? '$0' : 'No reporta');
+  const txtTiempo = (r) => (r.dias > 0 ? `+${plural(r.dias, 'día', 'días')}` : r.dias === 0 ? '0 días' : r.mods.length ? 'Con modificación; plazo no publicado' : 'No reporta');
 
   // ---------- Estado, sincronizado con la dirección ----------
   const S = { ...DEF };
@@ -292,11 +292,11 @@
       return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y), 'es')) * dir || b.valor - a.valor;
     });
   }
-  const celdaAdi = (r) => (r.adicion > 0 ? `<b>${cop(r.adicion)}</b>` : r.esAdicionDe ? `<span class="nr">Adición de ${r.esAdicionDe}</span>` : r.mods.length ? '<span class="etq etq-mod">Con modificación</span>' : `<span class="nr">${r.dias !== null ? '$0' : 'No reporta'}</span>`);
-  const celdaTie = (r) => (r.dias > 0 ? `<b>${txtTiempo(r)}</b>` : r.mods.length ? '<span class="etq etq-mod">Con modificación</span>' : `<span class="nr">${r.dias === 0 ? '0 días' : 'No reporta'}</span>`);
+  const celdaAdi = (r) => (r.adicion ? `<b>${cop(r.adicion)}</b>` : r.adicion === 0 ? '<span class="nr">$0</span>' : r.esAdicionDe ? `<span class="nr">Adición de ${r.esAdicionDe}</span>` : r.mods.length ? '<span class="etq etq-mod">Con modificación</span>' : `<span class="nr">${r.dias !== null ? '$0' : 'No reporta'}</span>`);
+  const celdaTie = (r) => (r.dias > 0 ? `<b>${txtTiempo(r)}</b>` : r.dias === 0 ? '<span class="nr">0 días</span>' : r.mods.length ? '<span class="etq etq-mod">Con modificación</span>' : '<span class="nr">No reporta</span>');
   const botones = (r) => `<span class="enlaces">${r.url ? `<a class="btn-ver" href="${esc(r.url)}" target="_blank" rel="noopener" aria-label="Ver ${r.num} en SECOP">Ver en SECOP</a>` : ''}${r.pdf ? `<a class="btn-ver alt" href="${docUrl(r.pdf)}" target="_blank" rel="noopener" aria-label="PDF del contrato ${r.num}">PDF</a>` : ''}${!r.url && !r.pdf ? '<span class="nr">Sin enlace</span>' : ''}</span>`;
   const valorDe = (r) => (r.cat.startsWith('Distribución') ? 'Sin cuantía' : cop(r.valor));
-  const conDe = (r) => (r.con ? esc(r.con) : '<span class="nr">No visible en datos abiertos</span>');
+  const conDe = (r) => (r.con ? esc(r.con) : '<span class="nr">No publicado</span>');
   function pintarTabla(rows) {
     const o = ordenar(rows), v = o.slice(0, limite);
     $('#t-count').textContent = `${plural(rows.length, 'registro', 'registros')} por ${copLargo(suma(rows))}`;
@@ -340,8 +340,8 @@
   function fijos() {
     const g = ROWS.filter((r) => r.cuenta), s = g.filter((r) => !r.con), m = ROWS.filter((r) => r.mods.length), sf = ROWS.filter((r) => !r.inicio || !r.fin);
     $('#corte').textContent = `Datos descargados el ${fecha(D.meta.descargado.slice(0, 10))} · ${nf.format(ROWS.length)} registros de las vigencias 2025 y 2026`;
-    $('#v-1').innerHTML = `<b>Contratistas:</b> en ${nf.format(s.length)} registros por ${copLargo(suma(s))} la ILV no diligenció el contratista en SECOP y tampoco está en su web. Hay que abrir los documentos de cada uno para saber quién fue.`;
-    $('#v-2').innerHTML = `<b>Adiciones y prórrogas:</b> la ILV no las reporta como dato. Solo se ven como archivos: ${nf.format(m.length)} registros tienen un documento de modificación u otrosí. Puede haber más. «No reporta» no significa que no haya habido adición.`;
+    $('#v-1').innerHTML = `<b>Contratistas:</b> en ${nf.format(ROWS.filter((r) => r.fuente === 'registro').length)} registros la ILV no puso el contratista ni en SECOP ni en su web: se leyó uno por uno en los PDF adjuntos (registro presupuestal u orden firmada). En ${nf.format(s.length)}, por ${copLargo(suma(s))}, no hay documento que diga quién fue.`;
+    $('#v-2').innerHTML = `<b>Adiciones y prórrogas:</b> la ILV no las reporta como dato, solo como archivos. Se leyeron los de los ${nf.format(m.length)} registros que tienen un documento de modificación. Las adiciones no están sumadas en el valor contratado, salvo la de Peldar, que tiene orden propia (OB26000050). Puede haber más sin publicar. «No reporta» no significa que no haya habido adición.`;
     $('#v-3').innerHTML = `<b>Fechas:</b> ${nf.format(sf.length)} registros no tienen fecha de inicio o de fin publicada.`;
     $('#leyenda').innerHTML = GK.map((k) => `<li><i style="background:${GRUPOS[k].c}"></i>${GRUPOS[k].n}</li>`).join('');
     $('#dep-titulo').textContent = `Ver los ${D.excluidos.length} registros excluidos`;

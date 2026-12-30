@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const RAIZ = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const leer = (f) => JSON.parse(fs.readFileSync(path.join(RAIZ, 'data_raw', f), 'utf8'));
 const procesos = leer('procesos.json'), eContratos = leer('contratos.json'), web = leer('web_ilv.json');
-const adjuntos = leer('contratistas_adjuntos.json'), ajustes = leer('ajustes.json'), meta = leer('meta.json');
+const adjuntos = leer('contratistas_adjuntos.json'), registro = leer('contratistas_registro.json'), ajustes = leer('ajustes.json'), meta = leer('meta.json');
 const crono = new Map(leer('cronograma.json').map((r) => [r.id_del_proceso, r]));
 const docs = new Map();
 for (const a of leer('archivos.json')) {
@@ -40,7 +40,10 @@ const ALIAS = [
   [/deportivo cali/, 'Deportivo Cali'], [/alas de liberta/, 'Fundación Alas de Libertad 23'], [/prosperidad y futuro/, 'Fundación Prosperidad y Futuro del Pacífico'],
   [/martinee?lli/, 'Eugenio David Martinelli'], [/^irley/, 'Irley Andrea Rivera López'], [/luvaga/, 'Luvaga SAS'], [/quimpac/, 'Quimpac de Colombia SA'], [/transportes especiales a/, 'Transportes Especiales A&S SAS'],
   [/nelson( david)? correa/, 'Nelson David Correa Quintero'], [/digital advertisement/, 'Digital Advertisement Group SAS'], [/^quack/, 'Quack de Colombia SAS'],
-  [/estado,? vida y previsora/, 'UT Estado Vida y Previsora'], [/ruesaa/, 'Comercializadora Ruesaa SAS'], [/cartones america/, 'Cartones América SA'], [/^cadena/, 'Cadena SA'],
+  [/estado,? vida y previsora/, 'UT Estado Vida y Previsora'], [/ruesa/, 'Comercializadora Ruesa SAS'], [/^guala/, 'Guala Closures de Colombia Ltda'], [/^lucta/, 'Lucta Grancolombiana SAS'], [/truher/, 'Plásticos Truher SA'], [/^jowat/, 'Jowat Andina SAS'],
+  [/^tapas (de )?las americas/, 'Tapas de las Américas SAS'], [/^control y automatizacion/, 'Control y Automatización Virtual SAS'], [/^liberty networks/, 'Liberty Networks de Colombia SAS'],
+  [/^empresas municipales/, 'Empresas Municipales de Cali (Emcali)'], [/^(claro|comcel)/, 'Comcel (Claro)'], [/^laboratorios? (de metrologia )?sigma/, 'Laboratorios de Metrología Sigma'],
+  [/^asdeoccidente|^asociacion de criadores de caballos/, 'Asociación de Criadores de Caballos de Paso y Fomento Equino del Occidente'], [/^soluciones kazak/, 'Soluciones Kazak SAS'], [/^dispapeles/, 'Dispapeles SAS'], [/^orca it/, 'Orca IT SAS'], [/cartones america/, 'Cartones América SA'], [/^cadena/, 'Cadena SA'],
   [/^cav service/, 'CAV Service División SAS'], [/^afv/, 'AFV Grupo Empresarial SAS'], [/^arecol/, 'Arecol SAS'], [/imaginarte/, 'Imaginarte Marketing SAS'],
   [/inside media/, 'Inside Media SAS'], [/people pass/, 'People Pass SAS'], [/fundacion delirio/, 'Fundación Delirio'], [/fundacion atenea/, 'Fundación Atenea'],
   [/ensalsate/, 'Fundación Ensálsate'], [/jf asociados/, 'Agencia de Aduanas JF Asociados SAS'], [/gcq/, 'GCQ Enterprises SAS'], [/clip tecnologia/, 'Clip Tecnología SAS'],
@@ -119,30 +122,29 @@ for (const p of procesos) {
   if (/borrador/i.test(p.estado_del_procedimiento)) { excluir(p, 'Borrador nunca publicado (su contrato quedó como 20250067)'); continue; }
   if (/^ILV/.test(num)) { excluir(p, 'Invitación abierta sin contrato registrado'); continue; }
   const k = crono.get(p.id_del_proceso) || {}, w = webPorNum.get(num);
-  const deSecop = nombrar(p.nombre_del_proveedor), deWeb = nombrar(w?.contratista), deAdj = nombrar(adjuntos[num]);
+  const deSecop = nombrar(p.nombre_del_proveedor), deWeb = nombrar(w?.contratista), deReg = nombrar(registro[num]), deAdj = nombrar(adjuntos[num]);
   const obj = [p.descripci_n_del_procedimiento, w?.objeto, p.nombre_del_procedimiento].find((o) => o && !/^(no definido|[\d.\s]+)$/i.test(o.trim()));
   filas.push({
     num, proceso: p, refProceso: p.referencia_del_proceso, objeto: obj, valor: Math.round(+p.precio_base),
     firma: fechaCO(k.fecha_de_firma_del_contrato), inicio: fechaCO(k.fecha_de_inicio_de_ejecuci), fin: fechaCO(k.plazo_de_ejecuci_n_del),
-    con: deSecop || deWeb || deAdj, fuente: deSecop ? 'secop' : deWeb ? 'web' : deAdj ? 'adjunto' : null, dias: null, electronico: false
+    con: deSecop || deWeb || deReg || deAdj, fuente: deSecop ? 'secop' : deWeb ? 'web' : deReg ? 'registro' : deAdj ? 'adjunto' : null, dias: null, electronico: false
   });
 }
 
 // ---------- 2. Enriquecer ----------
-const PARTES = { OB26000050: ['OB26000026', 'Adición del 50 % a la compra de envases a Peldar (OB26000026). Se dedujo de los adjuntos («MODIFICACION NO.01 AL CONTRATO 20260023») y del valor, que es exactamente la mitad del inicial.'], OP26000001: ['OP25000089', 'Segunda parte (60 %) de la compra de maquinaria a UT Dodoline con vigencia futura 2025–2026. La primera (40 %) es OP25000089. Se suman: no son un duplicado.'], OP25000089: ['OP26000001', 'Primera parte (40 %) de la compra de maquinaria a UT Dodoline con vigencia futura 2025–2026. La segunda (60 %) es OP26000001. Se suman: no son un duplicado.'] };
-const MODIF = /modificaci[oó]n|otro ?s[ií]|pr[oó]rroga|adici[oó]n/i;
+const PARTES = { OB26000050: ['OB26000026', 'Es la adición del 50 % a la compra de envases a Peldar (OB26000026, contrato 20260023), según la modificación n.º 1.'], OP26000001: ['OP25000089', 'Segunda parte (60 %) de la compra de maquinaria a UT Dodoline con vigencia futura 2025–2026. La primera (40 %) es OP25000089. Se suman: no son un duplicado.'], OP25000089: ['OP26000001', 'Primera parte (40 %) de la compra de maquinaria a UT Dodoline con vigencia futura 2025–2026. La segunda (60 %) es OP26000001. Se suman: no son un duplicado.'] };
+const MODIF = /modi?[dfo]|otro ?s[ií]|pr[oó]rroga|adici[oó]n/i, SOPORTE = /p[oó]liza|^crp/i; // la ILV escribe MODIF, MODF, MODIDFICACION, MODIOFICACION…
 const documentos = {};
 const contratos = filas.map((f) => {
   const vig = vigencia(f.num) || +f.proceso.fecha_de_publicacion_del.slice(0, 4);
   const lista = [...(docs.get(f.proceso.id_del_portafolio)?.values() || [])].sort((a, b) => a.f.localeCompare(b.f) || a.n.localeCompare(b.n));
-  const mods = lista.filter((d) => MODIF.test(d.n));
+  const mods = lista.filter((d) => MODIF.test(d.n) && !SOPORTE.test(d.n));
   let [cat, grupo] = clasificar(`${f.objeto} ${f.proceso.nombre_del_procedimiento}`);
   const aj = ajustes[f.num] || {};
   const notas = [];
   if (PARTES[f.num]) notas.push(PARTES[f.num][1]);
-  if (f.num === 'OB26000026') notas.push('Tiene una adición de $4.155.969.998, registrada como la orden OB26000050 (se dedujo de los adjuntos y de que es la mitad del valor inicial). Aquí se muestra como referencia; en los totales se cuenta una sola vez.');
-  if (f.num === '20250044') { mods.length = 0; notas.push('El adjunto «MODIFICACION 01 20250029» que aparece en este proceso corresponde al contrato 20250029.'); }
-  if (f.num === '20260029') notas.push('El archivo de modificación nombra el contrato 20260026, pero la ILV lo subió a este proceso.');
+  if (aj.nota) notas.push(aj.nota);
+  if (aj.sinMods) mods.length = 0; // el adjunto es de otro contrato
   if (f.valor < 1000 && cat !== 'Distribución y venta (sin cuantía)') notas.push('La ILV registró un valor simbólico en SECOP.');
   if (!urlDe(f.proceso)) notas.push('datos.gov.co no trae el enlace de este proceso; búsquelo en SECOP II por su número.');
   if (cat === 'Crédito de tesorería') notas.push('Es un préstamo que recibe la ILV, no un gasto: no se suma en los totales.');
@@ -156,9 +158,9 @@ const contratos = filas.map((f) => {
   const hay = (re) => lista.some((d) => re.test(d.n));
   return {
     num: f.num, ref: f.refProceso !== f.num ? f.refProceso : undefined, vig, tipo: tipoDe(f.num), obj: f.objeto.replace(/\s+/g, ' ').trim(),
-    con: aj.contratista || f.con, fuente: aj.contratista ? 'manual' : f.fuente, valor: f.valor, firma, inicio, fin, pub: dia(f.proceso.fecha_de_publicacion_del),
+    con: nombrar(aj.contratista) || f.con, fuente: aj.contratista ? 'manual' : f.fuente, valor: f.valor, firma, inicio, fin, pub: dia(f.proceso.fecha_de_publicacion_del),
     cat, grupo, cuenta: grupo !== 'fin',
-    adicion: aj.adicion ?? (f.num === 'OB26000026' ? 4155969998 : null), esAdicionDe: f.num === 'OB26000050' ? 'OB26000026' : undefined,
+    adicion: aj.adicion ?? null, esAdicionDe: f.num === 'OB26000050' ? 'OB26000026' : undefined,
     dias: aj.dias ?? f.dias, mods: mods.map((d) => [d.n, d.f, d.id]),
     cierre: hay(/liquidaci/i) ? 'Liquidado' : hay(/termina(ci|nci)/i) ? 'Terminado' : null,
     pdf: (lista.find((d) => /^contrato.*\.pdf$/i.test(d.n)) || lista.find((d) => /^o[bps] ?\d{8}(_\d+)?( ?firmas?)?\s*\.pdf$|^orden de (compra|servicio)/i.test(d.n)))?.id || null,
@@ -178,6 +180,7 @@ for (const c of contratos) {
 }
 const faltan = web.contratos.filter((w) => !nums.has(w.numero));
 const esperados = new Set(['20250060']); // la web lo lista con ese número; en SECOP es 20250067
+for (const k of [...Object.keys(ajustes), ...Object.keys(registro)]) if (!k.startsWith('_') && !nums.has(k)) fallas.push(`Dato leído de un PDF sin registro: ${k}`);
 for (const w of faltan) if (!esperados.has(w.numero)) fallas.push(`Está en la web de la ILV y no en el tablero: ${w.numero} ${w.contratista}`);
 if (fallas.length) { console.error(fallas.join('\n')); process.exit(1); }
 

@@ -38,10 +38,10 @@
     cab.values = ['N.º contrato', 'Tipo', 'Contratista', 'Objeto', 'Valor', 'Firma', 'Inicio', 'Fin', 'Adiciones en dinero', 'Modificación de tiempo', 'Estado', 'Categoría', 'Grupo de gasto', 'Fuente del contratista', '¿Suma en el total?', 'Enlace'];
     cabecera(cab);
     for (const r of filas) {
-      const f = h.addRow([r.num, r.tipo, r.con || 'No visible en datos abiertos', r.obj, r.valor, dia(r.firma), dia(r.inicio), dia(r.fin), r.adicion > 0 ? r.adicion : T.txtAdicion(r), r.dias > 0 ? r.dias : T.txtTiempo(r), r.estado, r.cat, T.grupo(r), T.fuente(r), r.cuenta ? 'Sí' : 'No', r.url ? { text: 'Ver en SECOP', hyperlink: r.url } : 'Sin enlace']);
+      const f = h.addRow([r.num, r.tipo, r.con || 'No publicado', r.obj, r.valor, dia(r.firma), dia(r.inicio), dia(r.fin), r.adicion !== null ? r.adicion : T.txtAdicion(r), r.dias !== null ? r.dias : T.txtTiempo(r), r.estado, r.cat, T.grupo(r), T.fuente(r), r.cuenta ? 'Sí' : 'No', r.url ? { text: 'Ver en SECOP', hyperlink: r.url } : 'Sin enlace']);
       f.alignment = { vertical: 'top', wrapText: true };
       f.getCell(5).numFmt = PESOS;
-      if (r.adicion > 0) f.getCell(9).numFmt = PESOS;
+      if (r.adicion !== null) f.getCell(9).numFmt = PESOS;
       for (const c of [6, 7, 8]) f.getCell(c).numFmt = DIA;
       if (r.url) f.getCell(16).font = { color: { argb: 'FF1B64BE' }, underline: true };
     }
@@ -86,7 +86,7 @@
     doc.autoTable({
       ...base, startY: y, rowPageBreak: 'avoid',
       head: [['N.º', 'Contratista', 'Objeto', 'Valor', 'Inicio', 'Fin', 'Adiciones en dinero', 'Modif. de tiempo', 'Estado', 'Contrato']],
-      body: filas.map((r) => [r.num, L(r.con || 'No visible en datos abiertos'), L(r.obj.length > 260 ? `${r.obj.slice(0, 260)}...` : r.obj), T.valorDe(r), T.fecha(r.inicio).replace('—', '-'), T.fecha(r.fin).replace('—', '-'), L(T.txtAdicion(r)), L(T.txtTiempo(r)), r.estado, r.url ? 'Ver en SECOP' : 'Sin enlace']),
+      body: filas.map((r) => [r.num, L(r.con || 'No publicado'), L(r.obj.length > 260 ? `${r.obj.slice(0, 260)}...` : r.obj), T.valorDe(r), T.fecha(r.inicio).replace('—', '-'), T.fecha(r.fin).replace('—', '-'), L(T.txtAdicion(r)), L(T.txtTiempo(r)), r.estado, r.url ? 'Ver en SECOP' : 'Sin enlace']),
       columnStyles: { 0: { cellWidth: 19 }, 1: { cellWidth: 38 }, 2: { cellWidth: 'auto' }, 3: { cellWidth: 26, halign: 'right' }, 4: { cellWidth: 18 }, 5: { cellWidth: 18 }, 6: { cellWidth: 25 }, 7: { cellWidth: 24 }, 8: { cellWidth: 19 }, 9: { cellWidth: 19 } },
       didParseCell: (d) => { if (d.section === 'body' && d.column.index === 9 && filas[d.row.index].url) d.cell.styles.textColor = [27, 100, 190]; },
       didDrawCell: (d) => { if (d.section === 'body' && d.column.index === 9 && filas[d.row.index].url) doc.link(d.cell.x, d.cell.y, d.cell.width, d.cell.height, { url: filas[d.row.index].url }); }
