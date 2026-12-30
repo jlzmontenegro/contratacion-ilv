@@ -52,7 +52,7 @@
   }));
   const POR = new Map(ROWS.map((r) => [r.num, r]));
   const docUrl = (id) => `https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocumentId=${encodeURIComponent(id)}&InCommunity=False&InPaymentGateway=False&DocUniqueIdentifier=`;
-  const txtAdicion = (r) => (r.adicion > 0 ? cop(r.adicion) : r.mods.length ? 'Con modificación; valor no publicado' : r.esAdicionDe ? `Es la adición de ${r.esAdicionDe}` : r.dias !== null ? '$0' : 'No reporta');
+  const txtAdicion = (r) => (r.adicion > 0 ? cop(r.adicion) : r.esAdicionDe ? `Es la adición de ${r.esAdicionDe}` : r.mods.length ? 'Con modificación; valor no publicado' : r.dias !== null ? '$0' : 'No reporta');
   const txtTiempo = (r) => (r.dias > 0 ? `+${plural(r.dias, 'día', 'días')}` : r.mods.length ? 'Con modificación; plazo no publicado' : r.dias === 0 ? '0 días' : 'No reporta');
 
   // ---------- Estado, sincronizado con la dirección ----------
@@ -292,7 +292,7 @@
       return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y), 'es')) * dir || b.valor - a.valor;
     });
   }
-  const celdaAdi = (r) => (r.adicion > 0 ? `<b>${cop(r.adicion)}</b>` : r.mods.length ? '<span class="etq etq-mod">Con modificación</span>' : r.esAdicionDe ? `<span class="nr">Adición de ${r.esAdicionDe}</span>` : `<span class="nr">${r.dias !== null ? '$0' : 'No reporta'}</span>`);
+  const celdaAdi = (r) => (r.adicion > 0 ? `<b>${cop(r.adicion)}</b>` : r.esAdicionDe ? `<span class="nr">Adición de ${r.esAdicionDe}</span>` : r.mods.length ? '<span class="etq etq-mod">Con modificación</span>' : `<span class="nr">${r.dias !== null ? '$0' : 'No reporta'}</span>`);
   const celdaTie = (r) => (r.dias > 0 ? `<b>${txtTiempo(r)}</b>` : r.mods.length ? '<span class="etq etq-mod">Con modificación</span>' : `<span class="nr">${r.dias === 0 ? '0 días' : 'No reporta'}</span>`);
   const botones = (r) => `<span class="enlaces">${r.url ? `<a class="btn-ver" href="${esc(r.url)}" target="_blank" rel="noopener" aria-label="Ver ${r.num} en SECOP">Ver en SECOP</a>` : ''}${r.pdf ? `<a class="btn-ver alt" href="${docUrl(r.pdf)}" target="_blank" rel="noopener" aria-label="PDF del contrato ${r.num}">PDF</a>` : ''}${!r.url && !r.pdf ? '<span class="nr">Sin enlace</span>' : ''}</span>`;
   const valorDe = (r) => (r.cat.startsWith('Distribución') ? 'Sin cuantía' : cop(r.valor));
